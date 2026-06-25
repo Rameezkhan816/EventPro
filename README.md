@@ -1,4 +1,13 @@
-# React + Vite
+# React + Vit
+
+# EventPro - Event Management UI
+
+👉 **Live Demo:** [Click Here to View Live Website](https://eventx124.netlify.app/)
+
+# Project Features
+- Modern Glassmorphism & Premium UI Layout
+- Fully Responsive Design (Mobile & Desktop)
+- Built with React and Tailwind CSS
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
